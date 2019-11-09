@@ -1,1 +1,1 @@
-Jetbot iso [Download](https://drive.google.com/open?id=10JGJ-hNSxSkk5lMgKs0YmezjONWFeNAR)
+Download [here](https://drive.google.com/open?id=10JGJ-hNSxSkk5lMgKs0YmezjONWFeNAR)
