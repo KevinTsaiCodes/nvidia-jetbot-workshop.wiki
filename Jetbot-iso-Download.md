@@ -1,1 +1,1 @@
-Download [here](https://drive.google.com/open?id=10JGJ-hNSxSkk5lMgKs0YmezjONWFeNAR)
+Download [here](https://drive.google.com/file/d/1GF2D814hkViwluZ5SgNKW56cQu_5Ekt5/view)
